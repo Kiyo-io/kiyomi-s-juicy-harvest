@@ -1,0 +1,10 @@
+{
+  "Name": "Kiyomi's Juicy Harvest",
+  "Author": "KiyomiKhaos",
+  "Version": "1.0.0",
+  "Description": "Allows Fruit Trees to grow adjacent to objects over 2 days and always produce iridium-quality fruit",
+  "UniqueID": "KiyomiKhaos.KiyomisJuicyHarvest",
+  "EntryDll": "Kiyomi's Juicy Harvest.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
