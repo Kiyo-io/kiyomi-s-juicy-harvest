@@ -10,7 +10,7 @@ A Stardew Valley mod that enhances fruit tree gameplay.
 
 ## Installation
 1. Install [SMAPI](https://smapi.io/)
-2. Download the latest release
+2. Download the latest release from [Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/43022)
 3. Unzip into `Stardew Valley/Mods`
 4. Run the game through SMAPI
 
